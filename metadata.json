@@ -1,0 +1,7 @@
+{
+  "name": "Hostel Attendance Pro",
+  "description": "A mobile-only QR-based attendance system for hostel students and superintendents.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
